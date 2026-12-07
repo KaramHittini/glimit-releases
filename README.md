@@ -1,4 +1,4 @@
-# Clippy
+# Glimit
 
 Copy here, paste there: a free clipboard that syncs between your Windows PC and Android phone, end-to-end encrypted.
 
